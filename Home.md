@@ -4,10 +4,10 @@
 # 指导老师：尹华
 
 # 第一阶段：
-1.ideaproposal
-2.scrummeeting
-3.planning
-4.product backlog
+## 1.ideaproposal
+## 2.scrummeeting
+## 3.planning
+## 4.product backlog
 
 
 
