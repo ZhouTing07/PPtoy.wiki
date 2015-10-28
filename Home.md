@@ -1,1 +1,13 @@
-Welcome to the PPtoy wiki!
+# 项目名称：PPtoy
+# 项目人员：周婷、翁立青、林碧华、王琨
+# 项目周期：八周
+# 指导老师：尹华
+
+# 第一阶段：
+1.ideaproposal
+2.scrummeeting
+3.planning
+4.product backlog
+
+
+
