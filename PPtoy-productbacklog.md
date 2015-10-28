@@ -1,1 +1,3 @@
-![https://github.com/ZhouTing07/PPtoy/blob/master/backlog/1.png](Step 1:)
+
+[Step 1](https://github.com/ZhouTing07/PPtoy/blob/master/backlog/1.png)
+
