@@ -8,7 +8,8 @@
 ### [在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-ideaproposal)
 ### [下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/ideaproposal.doc)
 ## 2.scrummeeting
-[下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/Scrummeeting.docx)
+### [在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-Scrum-meeting)
+### [下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/Scrummeeting.docx)
 ## 3.planning
 ## 4.product backlog
 
