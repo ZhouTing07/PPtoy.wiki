@@ -5,6 +5,7 @@
 
 # 第一阶段：
 ## 1.ideaproposal
+### [在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-ideaproposal)
 ### [下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/ideaproposal.doc)
 ## 2.scrummeeting
 ## 3.planning
