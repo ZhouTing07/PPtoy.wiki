@@ -11,6 +11,7 @@
 [在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-Scrum-meeting)
 [下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/Scrummeeting.docx)
 ### 3.planning
+[下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/planning.docx)
 ### 4.product backlog
 
 
