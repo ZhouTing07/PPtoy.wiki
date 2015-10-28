@@ -14,6 +14,7 @@
 [在线预览](https://github.com/ZhouTing07/PPtoy/wiki/PPtoy-planning)
 [下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/planning.docx)
 ### 4.product backlog
+[下载地址](https://github.com/ZhouTing07/PPtoy/blob/master/product%20backlog.doc)
 
 
 
